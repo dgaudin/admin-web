@@ -33,9 +33,6 @@ const useStyles = makeStyles()((theme: Theme) => ({
   licenseContainer: {
     margin: theme.spacing(1, 0, 1, 0),
   },
-  buyNow: {
-    margin: theme.spacing(0, 0, 0, 1),
-  },
   gridItem: {
     display: 'flex',
     flex: 1,
@@ -180,17 +177,6 @@ const LicenseTab = (props: LicenseTabProps) => {
               {t(license?.certificate ?'Reactivate license' : 'Reactivate license')}
             </Button>
           </Grid>
-          {license.maxUsers < 6 && <><Typography variant="body2">{t("Don't have a license?")}</Typography>
-            <Button
-              className={classes.buyNow}
-              variant="contained"
-              color="primary"
-              href="https://grommunio.com/product/"
-              target="_blank"
-              size="small"
-            >
-              {t('Buy now')}
-            </Button></>}
         </Grid>
         <Grid sx={{ flexDirection: "column" }} container className={classes.licenseContainer}>
           <Typography className={classes.data}>
